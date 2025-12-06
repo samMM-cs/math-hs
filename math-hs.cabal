@@ -24,10 +24,11 @@ library
   import: warnings
   -- Modules exported by the library.
   exposed-modules:
-    Math.Complex
-    Math.Dual
-    Math.Fraction
-    Math.Quaternion
+    Math.Numbers.Complex
+    Math.Numbers.Dual
+    Math.Numbers.Fraction
+    Math.Numbers.Quaternion
+    Math.Numbers.TypeNat
     Math.Vector
     Math.VectorSpace
 

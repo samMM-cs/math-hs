@@ -1,6 +1,6 @@
 {-# LANGUAGE TypeFamilies #-}
 
-module Math.Quaternion where
+module Math.Numbers.Quaternion where
 
 import Math.VectorSpace
   ( InnerProductSpace (innerProduct),

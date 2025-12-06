@@ -1,4 +1,4 @@
-module Math.Complex where
+module Math.Numbers.Complex where
 
 data Complex a = a :+ a
   deriving (Show, Eq)

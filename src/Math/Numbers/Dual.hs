@@ -1,4 +1,4 @@
-module Math.Dual where
+module Math.Numbers.Dual where
 
 data Dual a = Dual a a
   deriving (Show, Eq)

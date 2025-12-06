@@ -1,4 +1,4 @@
-module Math.Fraction where
+module Math.Numbers.Fraction where
 
 import Data.Ratio (denominator, numerator, (%))
 
